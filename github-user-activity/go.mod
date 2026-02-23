@@ -1,4 +1,4 @@
-module github.com/pandusatrianura/github-user-activity
+module github.com/pandusatrianura/backend-projects/github-user-activity
 
 go 1.25.5
 

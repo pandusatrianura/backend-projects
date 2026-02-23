@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/pandusatrianura/task-tracker-cli/internal/task"
+	"github.com/pandusatrianura/backend-projects/task-tracker-cli/internal/task"
 	"github.com/spf13/cobra"
 )
 

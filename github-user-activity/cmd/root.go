@@ -3,7 +3,7 @@ package cmd
 import (
 	"fmt"
 
-	"github.com/pandusatrianura/github-user-activity/internal/activity"
+	"github.com/pandusatrianura/backend-projects/github-user-activity/internal/activity"
 	"github.com/spf13/cobra"
 )
 

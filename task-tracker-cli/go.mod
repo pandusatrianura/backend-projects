@@ -1,4 +1,4 @@
-module github.com/pandusatrianura/task-tracker-cli
+module github.com/pandusatrianura/backend-projects/task-tracker-cli
 
 go 1.25.5
 
